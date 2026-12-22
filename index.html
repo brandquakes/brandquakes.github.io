@@ -131,8 +131,9 @@ h1,h2,h3,h4{font-family:var(--head);font-weight:500;letter-spacing:-.03em;line-h
 .adv-head p{max-width:40ch;color:var(--muted)}
 .adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:50px 40px}
 .adv-item h4{font-size:1.28rem;margin-bottom:12px}
-.adv-item p{color:var(--muted);font-size:.98rem}
-.adv-item .ico{width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center;margin-top:26px;color:var(--ink);transition:background .3s,color .3s,transform .4s cubic-bezier(.34,1.56,.64,1)}
+.adv-item{display:flex;flex-direction:column}
+.adv-item p{color:var(--muted);font-size:.98rem;margin-bottom:26px}
+.adv-item .ico{width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center;margin-top:auto;color:var(--ink);transition:background .3s,color .3s,transform .4s cubic-bezier(.34,1.56,.64,1)}
 .adv-item .ico svg{width:26px;height:26px}
 .adv-item:hover .ico{background:var(--teal);color:#fff;transform:rotate(-8deg) scale(1.1)}
 
